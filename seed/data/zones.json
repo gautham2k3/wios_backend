@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "name": "Cold Storage",
+  "maxcapacity": 10000,
+  "currentcapacity": 926
+},
+{
+  "_id": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "name": "Dry Goods",
+  "maxcapacity": 10000,
+  "currentcapacity": 8364
+},
+{
+  "_id": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "name": "Electronics",
+  "maxcapacity": 10000,
+  "currentcapacity": 1223
+},
+{
+  "_id": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "name": "Pharmaceuticals",
+  "maxcapacity": 10000,
+  "currentcapacity": 9780
+},
+{
+  "_id": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "name": "Apparel",
+  "maxcapacity": 10000,
+  "currentcapacity": 2035
+}]

@@ -1,0 +1,140 @@
+[{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab2"
+  },
+  "name": "Dairy",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "description": "Milk, cheese, butter and other dairy items"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab3"
+  },
+  "name": "Frozen Foods",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "description": "Frozen meals, ice cream and frozen vegetables"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "name": "Grains & Cereals",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "description": "Rice, wheat, oats and breakfast cereals"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab5"
+  },
+  "name": "Snacks & Beverages",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "description": "Chips, juices, soft drinks and packaged snacks"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab6"
+  },
+  "name": "Mobile & Tablets",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "description": "Smartphones, tablets and accessories"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "name": "Computers",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "description": "Laptops, desktops and peripherals"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab8"
+  },
+  "name": "OTC Medicines",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "description": "Over-the-counter medicines and supplements"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408ab9"
+  },
+  "name": "Medical Devices",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "description": "BP monitors, glucometers and health devices"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408aba"
+  },
+  "name": "Men's Wear",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "description": "T-shirts, trousers, formal and casual wear"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408abb"
+  },
+  "name": "Women's Wear",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "description": "Dresses, tops, ethnic wear and western wear"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408abc"
+  },
+  "name": "Health & Beauty",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "description": "Skincare, cosmetics, and personal hygiene products"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408abd"
+  },
+  "name": "Office & Stationery",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "description": "Writing tools, paper, and administrative office supplies"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "name": "Home & Furniture",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "description": "Furniture, home decor, and large household fittings"
+},
+{
+  "_id": {
+    "$oid": "69fb032d13707661c1408abf"
+  },
+  "name": "Household Essentials",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "description": "Cleaning supplies, paper products, and laundry care"
+}]

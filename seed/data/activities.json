@@ -1,0 +1,1936 @@
+[{
+  "_id": {
+    "$oid": "6a02cb64b5d431b545bdd278"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Men's Slim Fit Chinos (Men's Wear)",
+  "timestamp": {
+    "$date": "2026-05-12T06:40:36.443Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cb8db5d431b545bdd32f"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cb83b5d431b545bdd2d2 approved for 50 units of 27-inch 4K Monitor",
+  "timestamp": {
+    "$date": "2026-05-12T06:41:17.173Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cb8eb5d431b545bdd330"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "PixelPro Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T06:41:18.488Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cbc4b5d431b545bdd413"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "274 units sold for Mixed Fruit Juice 1L (Snacks & Beverages)",
+  "timestamp": {
+    "$date": "2026-05-12T06:42:12.853Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cc97b5d431b545bdd5c5"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "171 units sold for Cashew Nuts 500g (Snacks & Beverages)",
+  "timestamp": {
+    "$date": "2026-05-12T06:45:43.518Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ccdeb5d431b545bdd67f"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc9ab5d431b545bdd621 approved for 50 units of Mixed Fruit Juice 1L",
+  "timestamp": {
+    "$date": "2026-05-12T06:46:54.680Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cce0b5d431b545bdd680"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "NutriCrunch Suppliers got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T06:46:56.009Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ccedb5d431b545bdd73a"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T06:47:09.740Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ccf1b5d431b545bdd73b"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "NutriCrunch Suppliers got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T06:47:13.030Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cd29b5d431b545bdd7fd"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T06:48:08.999Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cd4eb5d431b545bdd911"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cd3cb5d431b545bdd8b2 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T06:48:46.544Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cd4fb5d431b545bdd912"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T06:48:47.991Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02cd85b5d431b545bdd9d1"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T06:49:41.083Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e6681d91b88ee8f5edf5"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Smartphone X12 Pro (Mobile & Tablets)",
+  "timestamp": {
+    "$date": "2026-05-12T08:35:52.439Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e6951d91b88ee8f5ee25"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Scotch Tape Pack of 12 (Office & Stationery)",
+  "timestamp": {
+    "$date": "2026-05-12T08:36:37.217Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e8966e5f11e4da3828fc"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T08:45:10.100Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e8976e5f11e4da3828fd"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T08:45:11.734Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e9513f38faccc405e9de"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T08:48:17.483Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e9533f38faccc405e9df"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T08:48:19.290Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e9723f38faccc405eb73"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "55 units sold for 27-inch 4K Monitor (Computers)",
+  "timestamp": {
+    "$date": "2026-05-12T08:48:50.692Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e9833f38faccc405ecec"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02e9723f38faccc405eb74 approved for 50 units of 27-inch 4K Monitor",
+  "timestamp": {
+    "$date": "2026-05-12T08:49:07.375Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02e9843f38faccc405eced"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "PixelPro Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T08:49:08.986Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ea486e1c8aebb25a4892"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T08:52:24.584Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ea4a6e1c8aebb25a4893"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T08:52:25.999Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02eb2f6e1c8aebb25a4c51"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T08:56:15.955Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02eb316e1c8aebb25a4c52"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T08:56:17.551Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ec71ac847197ca7184ab"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T09:01:37.794Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ec73ac847197ca7184ac"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T09:01:39.196Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ed820e9d2d2697d1b791"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T09:06:10.590Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ed840e9d2d2697d1b792"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T09:06:12.229Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ee520e9d2d2697d1baad"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T09:09:38.160Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ee530e9d2d2697d1baae"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T09:09:39.764Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ee970e9d2d2697d1bc46"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T09:10:47.016Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02ee980e9d2d2697d1bc47"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T09:10:48.390Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f0c4f269f60e13a4dadb"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 60 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T09:20:04.908Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f0c6f269f60e13a4dadc"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T09:20:06.678Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f7edb2783f28e4d082ca"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "1 units sold for Smartphone X12 Pro (Mobile & Tablets)",
+  "timestamp": {
+    "$date": "2026-05-12T09:50:37.610Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f824b2783f28e4d0849a"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 100 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T09:51:32.188Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f825b2783f28e4d0849b"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T09:51:33.742Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f853b2783f28e4d0857b"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:19.761Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f856b2783f28e4d085c7"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:22.181Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f858b2783f28e4d08610"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:24.851Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f85cb2783f28e4d08656"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:28.177Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f85eb2783f28e4d08699"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:30.684Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f861b2783f28e4d086d9"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:33.532Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f864b2783f28e4d08716"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:36.676Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f868b2783f28e4d08750"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:40.198Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f86bb2783f28e4d08787"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:43.077Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f86eb2783f28e4d087bb"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:46.272Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f870b2783f28e4d087ec"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:48.982Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f875b2783f28e4d0881a"
+  },
+  "eventname": "Mixed Fruit Juice 1L",
+  "eventdesc": "Mixed Fruit Juice 1L batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T09:52:53.290Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f88db2783f28e4d08922"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02f87cb2783f28e4d088a0 approved for 50 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T09:53:17.101Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f88eb2783f28e4d08923"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T09:53:18.878Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f9a8cc16cca173b87bb6"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "50 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-12T09:58:00.904Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02f9c1cc16cca173b87c92"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "75 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-12T09:58:25.150Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02fb29cc16cca173b87d70"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02f87cb2783f28e4d088a1 approved for 50 units of Mixed Fruit Juice 1L",
+  "timestamp": {
+    "$date": "2026-05-12T10:04:25.894Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a02fb2bcc16cca173b87d71"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T10:04:27.675Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0303c0cc16cca173b881eb"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 100 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T10:41:04.315Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0303c3cc16cca173b881ec"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T10:41:07.392Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030d093329c85fa3a08eed"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a02cc97b5d431b545bdd5c6 approved for 100 units of Cashew Nuts 500g",
+  "timestamp": {
+    "$date": "2026-05-12T11:20:41.253Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030d0d3329c85fa3a08eee"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "SnackWorld Distributors got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T11:20:45.488Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030d693329c85fa3a08fdd"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "100 units sold for Paneer 200g (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-12T11:22:17.878Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030d8d3329c85fa3a090bf"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "90 units sold for Paneer 200g (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-12T11:22:53.199Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030d9e3329c85fa3a0918e"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a030d8d3329c85fa3a090c0 approved for 50 units of Paneer 200g",
+  "timestamp": {
+    "$date": "2026-05-12T11:23:10.856Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030da13329c85fa3a0918f"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "PureGold Dairy Pvt Ltd got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T11:23:13.421Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030dc13329c85fa3a09276"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "80 units sold for Chocolate Ice Cream 500ml (Frozen Foods)",
+  "timestamp": {
+    "$date": "2026-05-12T11:23:45.559Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030dd03329c85fa3a09348"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a030dc13329c85fa3a09277 approved for 50 units of Chocolate Ice Cream 500ml",
+  "timestamp": {
+    "$date": "2026-05-12T11:24:00.609Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030dd23329c85fa3a09349"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "ArcticBlast Foods got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T11:24:02.585Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030e3e3329c85fa3a09472"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "295 units sold for Basmati Rice 5kg (Grains & Cereals)",
+  "timestamp": {
+    "$date": "2026-05-12T11:25:50.822Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030e773329c85fa3a09614"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a030e3e3329c85fa3a09473 approved for 50 units of Basmati Rice 5kg",
+  "timestamp": {
+    "$date": "2026-05-12T11:26:47.497Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030e783329c85fa3a09615"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "GrainMaster Supplies got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T11:26:48.913Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a030fbb3329c85fa3a09928"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:32:11.485Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0310173329c85fa3a0996c"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:33:43.026Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03101c3329c85fa3a09993"
+  },
+  "eventname": "Basmati Rice 5kg",
+  "eventdesc": "Basmati Rice 5kg batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:33:48.088Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03104b3329c85fa3a099cc"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:34:35.096Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03104d3329c85fa3a099fe"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:34:37.222Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03104f3329c85fa3a09a2d"
+  },
+  "eventname": "Cashew Nuts 500g",
+  "eventdesc": "Cashew Nuts 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:34:39.454Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0310982c45068b95f6561e"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:35:52.429Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0310ec2c45068b95f65667"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new abc batch added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:37:16.896Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0310f72c45068b95f65698"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:37:27.027Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03110c2c45068b95f656c3"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:37:48.515Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03112c2c45068b95f657b1"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:38:20.076Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0311622c45068b95f65891"
+  },
+  "eventname": "Paneer 200g",
+  "eventdesc": "Paneer 200g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:39:14.418Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0313a843917676fb05cd69"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a03135a43917676fb05cc3d approved for 30 units of Cheddar Cheese 500g",
+  "timestamp": {
+    "$date": "2026-05-12T11:48:56.945Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0313aa43917676fb05cd6a"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "FreshFarm Dairy Co. got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T11:48:58.520Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0313d543917676fb05cefb"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a0313ac43917676fb05cdc6 approved for 50 units of Cheddar Cheese 500g",
+  "timestamp": {
+    "$date": "2026-05-12T11:49:41.028Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0313d643917676fb05cefc"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "FreshFarm Dairy Co. got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-12T11:49:42.466Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0313eb43917676fb05cfbd"
+  },
+  "eventname": "Cheddar Cheese 500g",
+  "eventdesc": "Cheddar Cheese 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:50:03.072Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0313ef43917676fb05cfd7"
+  },
+  "eventname": "Cheddar Cheese 500g",
+  "eventdesc": "Cheddar Cheese 500g batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T11:50:07.748Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a034c9250b5eb5c126e9e82"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T15:51:46.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a034cac50b5eb5c126e9eb7"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T15:52:12.568Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a034cc650b5eb5c126e9eda"
+  },
+  "eventname": "Basmati Rice 5kg",
+  "eventdesc": "A new Basmati Rice 5kg batch added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T15:52:38.575Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a034cce50b5eb5c126e9f08"
+  },
+  "eventname": "Basmati Rice 5kg",
+  "eventdesc": "Basmati Rice 5kg batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-12T15:52:46.536Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03e6fbab4bebaa567ea7df"
+  },
+  "eventname": "Mixed Fruit Juice 1L",
+  "eventdesc": "Mixed Fruit Juice 1L batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T02:50:35.517Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03ec7c869081d13dea0642"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:14:04.329Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03ec94869081d13dea065b"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new abc batch added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:14:28.413Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03ecb2869081d13dea0664"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new abc batch added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:14:58.971Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03ecc7f4934ddfd5e80f85"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:15:19.711Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03ecdaf4934ddfd5e80f95"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:15:38.736Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03ece9f4934ddfd5e80fae"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new abc batch added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:15:53.749Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03ecfff4934ddfd5e80fca"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:16:15.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f03c0f3fecfc35268914"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:30:04.443Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f04c0f3fecfc3526892d"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new abc batch added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:30:20.457Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f0530f3fecfc35268949"
+  },
+  "eventname": "abc",
+  "eventdesc": "abc batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:30:27.881Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f05d0f3fecfc35268962"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:30:37.581Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f2fe0f3fecfc352689b1"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "5 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T03:41:50.711Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f3510f3fecfc352689df"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "5 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T03:43:13.763Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f3a80f3fecfc352689e8"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:44:40.770Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f3ad0f3fecfc352689ff"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T03:44:45.589Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f3ec0f3fecfc35268a36"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T03:45:48.362Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f41d0f3fecfc35268a64"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T03:46:37.838Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f4450f3fecfc35268b1f"
+  },
+  "eventname": "Supplier Details Updated",
+  "eventdesc": "FreshFarm Dairy Co. details has been changed",
+  "timestamp": {
+    "$date": "2026-05-13T03:47:17.086Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a03f44b0f3fecfc35268b20"
+  },
+  "eventname": "Supplier Details Updated",
+  "eventdesc": "FreshFarm Dairy Co. details has been changed",
+  "timestamp": {
+    "$date": "2026-05-13T03:47:23.475Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0400d8750de4fd33d1aefb"
+  },
+  "eventname": "Full Cream Milk 1L",
+  "eventdesc": "A new Full Cream Milk 1L batch added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T04:40:56.321Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a04018fd1248586e659e535"
+  },
+  "eventname": "aaa",
+  "eventdesc": "A new product  aaa  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T04:43:59.313Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a040229d1248586e659e556"
+  },
+  "eventname": "aaa",
+  "eventdesc": " aaa product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T04:46:33.724Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a040234d1248586e659e567"
+  },
+  "eventname": "Full Cream Milk 1L",
+  "eventdesc": "Full Cream Milk 1L batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T04:46:44.935Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a04031ad1248586e659e584"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T04:50:34.532Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a040333d1248586e659e59d"
+  },
+  "eventname": "abc",
+  "eventdesc": " abc product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-13T04:50:59.851Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a040eb26c60df344ca1d453"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Cheddar Cheese 500g (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T05:40:02.813Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a040ee26c60df344ca1d47b"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "5 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T05:40:50.270Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0410716c60df344ca1d4bf"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Men's Slim Fit Chinos (Men's Wear)",
+  "timestamp": {
+    "$date": "2026-05-13T05:47:29.551Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a041dcb139444d63383a2cb"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Paneer 200g (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T06:44:27.533Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a04353a5aef58420f8e6489"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "2 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-13T08:24:26.049Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b52b7d794325353d1a9e"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee0a was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:39.652Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b52d7d794325353d1a9f"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee09 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:41.928Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b52f7d794325353d1aa0"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee08 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:43.721Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5317d794325353d1aa1"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee07 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:45.384Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5337d794325353d1aa2"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee06 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:47.440Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5357d794325353d1aa3"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee05 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:49.548Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5377d794325353d1aa4"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee04 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:51.090Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5387d794325353d1aa5"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee03 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:52.803Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b53a7d794325353d1aa6"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee02 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:54.536Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b53c7d794325353d1aa7"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee01 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:56.503Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b53e7d794325353d1aa8"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eee00 was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:31:58.250Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5407d794325353d1aa9"
+  },
+  "eventname": "Ticket Rejected",
+  "eventdesc": "Ticket 6a04b681eda4802b333eedff was rejected",
+  "timestamp": {
+    "$date": "2026-05-17T12:32:00.050Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5607d794325353d1aba"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a04b680eda4802b333eedf9 approved for 50 units of Cheddar Cheese 500g",
+  "timestamp": {
+    "$date": "2026-05-17T12:32:32.780Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b56c7d794325353d1abb"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "FreshFarm Dairy Co. got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-17T12:32:44.029Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5b17d794325353d1b88"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a09b51c7d794325353d1a49 approved for 50 units of A4 Copier Paper Box of 10 Reams",
+  "timestamp": {
+    "$date": "2026-05-17T12:33:53.293Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5b57d794325353d1b89"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "StatioMart Pvt Ltd got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-17T12:33:57.193Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b6687d794325353d1c73"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Cheddar Cheese 500g (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-17T12:36:56.228Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b6ee7d794325353d1cc5"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "10 units sold for Poha 1kg (Grains & Cereals)",
+  "timestamp": {
+    "$date": "2026-05-17T12:39:10.972Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b75a7d794325353d1cec"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "5 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-17T12:40:58.532Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b7e4493dcc8a9991b5b1"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "5 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-17T12:43:16.093Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b875df82fb7550eb70e6"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "2 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-17T12:45:41.148Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09eb7499aa351856e9afb8"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "50 units sold for Potato Chips 200g (Snacks & Beverages)",
+  "timestamp": {
+    "$date": "2026-05-17T16:23:16.838Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09ebf699aa351856e9afdf"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "3 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-17T16:25:26.484Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09ec7499aa351856e9b004"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "2 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-17T16:27:32.922Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09edc60af8a8d5951b5b2e"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a09b51c7d794325353d1a41 approved for 50 units of Full Cream Milk 1L",
+  "timestamp": {
+    "$date": "2026-05-17T16:33:10.944Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09edf90af8a8d5951b5c00"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "60 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-17T16:34:01.730Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0c2647618b6cc249eb60e3"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "2 units sold for Wireless Keyboard & Mouse (Computers)",
+  "timestamp": {
+    "$date": "2026-05-19T08:58:47.239Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0e82e30ac85b97226a020d"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-21T03:58:27.058Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0e83030ac85b97226a023c"
+  },
+  "eventname": "abc",
+  "eventdesc": "A new product  abc  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-21T03:58:59.151Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0e83440ac85b97226a040b"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "25 units sold for abc (Grains & Cereals)",
+  "timestamp": {
+    "$date": "2026-05-21T04:00:04.737Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb5c6b8a535d3356fb3d6"
+  },
+  "eventname": "Ipad",
+  "eventdesc": "A new product  Ipad  added to Inventory",
+  "timestamp": {
+    "$date": "2026-05-21T07:35:34.502Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb624b8a535d3356fb4ba"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a0c4a61a562f2c9b31ebd86 approved for 70 units of Full Cream Milk 1L",
+  "timestamp": {
+    "$date": "2026-05-21T07:37:08.361Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb629b8a535d3356fb4bb"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "FreshFarm Dairy Co. got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-21T07:37:13.784Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb672b8a535d3356fb573"
+  },
+  "eventname": "Supplier Details Updated",
+  "eventdesc": "FreshFarm Dairy Co. details has been changed",
+  "timestamp": {
+    "$date": "2026-05-21T07:38:26.696Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb69ab8a535d3356fb577"
+  },
+  "eventname": "Supplier Added",
+  "eventdesc": "Gautham has been added as a supplier",
+  "timestamp": {
+    "$date": "2026-05-21T07:39:06.442Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb6dfb8a535d3356fb66d"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a09edb60af8a8d5951b5ac9 approved for 50 units of A4 Copier Paper Box of 10 Reams",
+  "timestamp": {
+    "$date": "2026-05-21T07:40:15.994Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb6e2b8a535d3356fb66e"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "PaperWise Traders got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-21T07:40:18.406Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb728b8a535d3356fb826"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a0eb6ffb8a535d3356fb74d approved for 100 units of A4 Copier Paper Box of 10 Reams",
+  "timestamp": {
+    "$date": "2026-05-21T07:41:28.195Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb72ab8a535d3356fb827"
+  },
+  "eventname": "Supplier Feedback",
+  "eventdesc": "StatioMart Pvt Ltd got a new rating..",
+  "timestamp": {
+    "$date": "2026-05-21T07:41:30.447Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0fd387287f29c3654f075f"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "50 units sold for Door Mat Pack of 3 (Home & Furniture)",
+  "timestamp": {
+    "$date": "2026-05-22T03:54:47.526Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0fd8ffcf29153c2abe1daf"
+  },
+  "eventname": "Supplier Details Updated",
+  "eventdesc": "FreshFarm Dairy Co. details has been changed",
+  "timestamp": {
+    "$date": "2026-05-22T04:18:07.754Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a101772991cf835c6260f22"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "100 units sold for Potato Chips 200g (Snacks & Beverages)",
+  "timestamp": {
+    "$date": "2026-05-22T08:44:34.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1018467a6b5eb155660ca5"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "15 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-22T08:48:06.440Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1018e7810e930ff27f4030"
+  },
+  "eventname": "Supplier Details Updated",
+  "eventdesc": "FreshFarm Dairy Co. details has been changed",
+  "timestamp": {
+    "$date": "2026-05-22T08:50:47.633Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1018fd810e930ff27f4031"
+  },
+  "eventname": "Supplier Details Updated",
+  "eventdesc": "Heritage Creamery Ltd details has been changed",
+  "timestamp": {
+    "$date": "2026-05-22T08:51:09.464Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a101932810e930ff27f4032"
+  },
+  "eventname": "Supplier Deleted",
+  "eventdesc": "Gautham has been deleted from suppliers list",
+  "timestamp": {
+    "$date": "2026-05-22T08:52:02.184Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a101966810e930ff27f4054"
+  },
+  "eventname": "Supplier Details Updated",
+  "eventdesc": "FreshFarm Dairy Co. details has been changed",
+  "timestamp": {
+    "$date": "2026-05-22T08:52:54.864Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a101c03810e930ff27f4444"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "60 units sold for Rolled Oats 1kg (Grains & Cereals)",
+  "timestamp": {
+    "$date": "2026-05-22T09:04:03.848Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a101c6e810e930ff27f44cb"
+  },
+  "eventname": "Sale Submitted",
+  "eventdesc": "45 units sold for Full Cream Milk 1L (Dairy)",
+  "timestamp": {
+    "$date": "2026-05-22T09:05:50.309Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a101c86810e930ff27f4654"
+  },
+  "eventname": "Ticket Approved",
+  "eventdesc": "Ticket 6a101c6e810e930ff27f44cc approved for 50 units of Full Cream Milk 1L",
+  "timestamp": {
+    "$date": "2026-05-22T09:06:14.036Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a102166810e930ff27f473c"
+  },
+  "eventname": "Full Cream Milk 1L",
+  "eventdesc": "Full Cream Milk 1L batch has  modified in Inventory",
+  "timestamp": {
+    "$date": "2026-05-22T09:27:02.758Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a10217e810e930ff27f4751"
+  },
+  "eventname": "Cheddar Cheese 500g",
+  "eventdesc": " Cheddar Cheese 500g product has deleted from Inventory",
+  "timestamp": {
+    "$date": "2026-05-22T09:27:26.370Z"
+  },
+  "__v": 0
+}]

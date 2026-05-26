@@ -1,0 +1,103 @@
+[{
+  "_id": {
+    "$oid": "6a09b5607d794325353d1ab9"
+  },
+  "productid": {
+    "$oid": "69fb052f13707661c1408aef"
+  },
+  "quantity": 50,
+  "timestamp": {
+    "$date": "2026-05-17T12:32:32.776Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09b5b17d794325353d1b87"
+  },
+  "productid": {
+    "$oid": "69fb052f13707661c1408b30"
+  },
+  "quantity": 50,
+  "timestamp": {
+    "$date": "2026-05-17T12:33:53.289Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a09edc60af8a8d5951b5b2d"
+  },
+  "productid": {
+    "$oid": "69fb052f13707661c1408aee"
+  },
+  "quantity": 50,
+  "timestamp": {
+    "$date": "2026-05-17T16:33:10.941Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb624b8a535d3356fb4b9"
+  },
+  "productid": {
+    "$oid": "69fb052f13707661c1408aee"
+  },
+  "supplierid": {
+    "$oid": "69fb03f313707661c1408ac2"
+  },
+  "quantity": 70,
+  "timestamp": {
+    "$date": "2026-05-21T07:37:08.352Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb6dfb8a535d3356fb66c"
+  },
+  "productid": {
+    "$oid": "69fb052f13707661c1408b30"
+  },
+  "supplierid": {
+    "$oid": "69fb03f313707661c1408ae3"
+  },
+  "quantity": 50,
+  "timestamp": {
+    "$date": "2026-05-21T07:40:15.988Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb728b8a535d3356fb825"
+  },
+  "productid": {
+    "$oid": "69fb052f13707661c1408b30"
+  },
+  "supplierid": {
+    "$oid": "69fb03f313707661c1408ae4"
+  },
+  "quantity": 100,
+  "timestamp": {
+    "$date": "2026-05-21T07:41:28.191Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a101c86810e930ff27f4653"
+  },
+  "productid": {
+    "$oid": "69fb052f13707661c1408aee"
+  },
+  "supplierid": {
+    "$oid": "69fb03f313707661c1408ac2"
+  },
+  "quantity": 50,
+  "timestamp": {
+    "$date": "2026-05-22T09:06:14.030Z"
+  },
+  "__v": 0
+}]

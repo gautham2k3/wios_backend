@@ -1,0 +1,2947 @@
+[{
+  "_id": {
+    "$oid": "69fb052f13707661c1408aee"
+  },
+  "name": "Full Cream Milk 1L",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab2"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac3"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    }
+  ],
+  "description": "Fresh full cream milk pack 1 litre",
+  "inventory": [
+    {
+      "quantity": 38,
+      "expirydate": {
+        "$date": "2026-05-30T00:00:00.000Z"
+      },
+      "price": 32,
+      "_id": {
+        "$oid": "6a0eb624b8a535d3356fb4aa"
+      }
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-22T09:27:02.803Z"
+  },
+  "__v": 13
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af0"
+  },
+  "name": "Butter Unsalted 100g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab2"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac4"
+    }
+  ],
+  "description": "Pure unsalted butter block 100g",
+  "inventory": [
+    {
+      "quantity": 55,
+      "expirydate": {
+        "$date": "2026-07-05T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e350ddfca96efe0015"
+      },
+      "price": 55
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:18:33.650Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af1"
+  },
+  "name": "Skimmed Milk 500ml",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab2"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac4"
+    }
+  ],
+  "description": "Low-fat skimmed milk pack 500ml",
+  "inventory": [
+    {
+      "quantity": 50,
+      "expirydate": {
+        "$date": "2026-07-10T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3148a047475fd55ce"
+      },
+      "price": 38
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:34:54.381Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af2"
+  },
+  "name": "Greek Yogurt 400g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab2"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac3"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac4"
+    }
+  ],
+  "description": "Thick creamy Greek yogurt 400g cup",
+  "inventory": [
+    {
+      "quantity": 90,
+      "expirydate": {
+        "$date": "2026-06-20T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e38203a7a439cc5cac"
+      },
+      "price": 120
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af3"
+  },
+  "name": "Paneer 200g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab2"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    }
+  ],
+  "description": "Fresh cottage cheese paneer block 200g",
+  "inventory": [
+    {
+      "quantity": 48,
+      "expirydate": {
+        "$date": "2026-06-05T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a0465157b028d11ca78458e"
+      },
+      "price": 105
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-14T05:02:02.738Z"
+  },
+  "__v": 5
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af4"
+  },
+  "name": "Frozen Peas 1kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab3"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac5"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac6"
+    }
+  ],
+  "description": "Flash frozen garden peas 1kg pack",
+  "inventory": [
+    {
+      "quantity": 100,
+      "expirydate": {
+        "$date": "2026-09-07T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e347bc6471c420563f"
+      },
+      "price": 95
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af5"
+  },
+  "name": "Chocolate Ice Cream 500ml",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab3"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac5"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac6"
+    }
+  ],
+  "description": "Rich chocolate ice cream tub 500ml",
+  "inventory": [
+    {
+      "quantity": 10,
+      "expirydate": {
+        "$date": "2026-12-31T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3411b450a5c876f64"
+      },
+      "price": 155
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-12T11:24:00.595Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af6"
+  },
+  "name": "Frozen Corn Kernels 500g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab3"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac5"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac7"
+    }
+  ],
+  "description": "Sweet frozen corn kernels 500g pack",
+  "inventory": [
+    {
+      "quantity": 140,
+      "expirydate": {
+        "$date": "2026-09-11T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3fe8c62fbc533dc89"
+      },
+      "price": 75
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af7"
+  },
+  "name": "Frozen Mixed Vegetables 1kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab3"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac5"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac7"
+    }
+  ],
+  "description": "Assorted frozen vegetables blend 1kg",
+  "inventory": [
+    {
+      "quantity": 120,
+      "expirydate": {
+        "$date": "2026-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e39aeb78b3c0c1b098"
+      },
+      "price": 110
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af8"
+  },
+  "name": "Vanilla Ice Cream 1L",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab3"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac6"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac7"
+    }
+  ],
+  "description": "Classic vanilla ice cream tub 1 litre",
+  "inventory": [
+    {
+      "quantity": 75,
+      "expirydate": {
+        "$date": "2026-12-15T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e323e10266f6ddf445"
+      },
+      "price": 180
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408af9"
+  },
+  "name": "Frozen French Fries 500g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aab"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab3"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac6"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac7"
+    }
+  ],
+  "description": "Crispy pre-cut frozen french fries 500g",
+  "inventory": [
+    {
+      "quantity": 200,
+      "expirydate": {
+        "$date": "2026-11-20T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3aefba75a90f3a434"
+      },
+      "price": 85
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408afa"
+  },
+  "name": "Basmati Rice 5kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac8"
+    }
+  ],
+  "description": "Premium aged basmati rice 5kg bag",
+  "inventory": [
+    {
+      "quantity": 5,
+      "expirydate": {
+        "$date": "2027-01-20T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3ef23363062b7afe9"
+      },
+      "price": 50
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-14T04:14:41.686Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408afb"
+  },
+  "name": "Rolled Oats 1kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac8"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac9"
+    }
+  ],
+  "description": "Whole grain rolled oats 1kg pack",
+  "inventory": [
+    {
+      "quantity": 190,
+      "expirydate": {
+        "$date": "2026-11-18T00:00:00.000Z"
+      },
+      "price": 130,
+      "_id": {
+        "$oid": "6a02c3e33ecaaa2d9352f8c2"
+      }
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-22T09:04:03.801Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408afc"
+  },
+  "name": "Wheat Flour 10kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac8"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aca"
+    }
+  ],
+  "description": "Fine milled whole wheat flour 10kg bag",
+  "inventory": [
+    {
+      "quantity": 300,
+      "expirydate": {
+        "$date": "2026-07-20T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3b7a695a434a3d2a5"
+      },
+      "price": 370
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408afd"
+  },
+  "name": "Toor Dal 5kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac8"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aca"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    }
+  ],
+  "description": "Premium split pigeon peas 5kg bag",
+  "inventory": [
+    {
+      "quantity": 280,
+      "expirydate": {
+        "$date": "2027-01-10T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e33d8c083272539b79"
+      },
+      "price": 320
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408afe"
+  },
+  "name": "Sooji Semolina 2kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac9"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aca"
+    }
+  ],
+  "description": "Fine semolina for cooking and baking 2kg",
+  "inventory": [
+    {
+      "quantity": 200,
+      "expirydate": {
+        "$date": "2026-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3dd7eaf273b150e07"
+      },
+      "price": 90
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408aff"
+  },
+  "name": "Poha 1kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac9"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aca"
+    }
+  ],
+  "description": "Flattened rice flakes thick cut 1kg",
+  "inventory": [
+    {
+      "quantity": 350,
+      "expirydate": {
+        "$date": "2026-10-30T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3e9f73bca04280261"
+      },
+      "price": 55
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b00"
+  },
+  "name": "Potato Chips 200g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab5"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acb"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acc"
+    }
+  ],
+  "description": "Salted crispy potato chips 200g",
+  "inventory": [
+    {
+      "quantity": 400,
+      "expirydate": {
+        "$date": "2026-12-22T00:00:00.000Z"
+      },
+      "price": 45,
+      "_id": {
+        "$oid": "6a02c3e3cbc8ff34177ea4c1"
+      }
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-22T08:44:33.944Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b01"
+  },
+  "name": "Mango Juice 1L",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab5"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acb"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acc"
+    }
+  ],
+  "description": "100% natural mango juice 1 litre pack",
+  "inventory": [
+    {
+      "quantity": 320,
+      "expirydate": {
+        "$date": "2026-10-24T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e37fb2f55d2fcc0184"
+      },
+      "price": 85
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b02"
+  },
+  "name": "Cashew Nuts 500g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab5"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acb"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acd"
+    }
+  ],
+  "description": "Roasted and salted premium cashew nuts 500g",
+  "inventory": [
+    {
+      "quantity": 9,
+      "expirydate": {
+        "$date": "2026-12-26T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3b1858274062236b3"
+      },
+      "price": 420
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:48:02.454Z"
+  },
+  "__v": 15
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b03"
+  },
+  "name": "Mixed Fruit Juice 1L",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab5"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acb"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acd"
+    }
+  ],
+  "description": "Mixed tropical fruit juice no added sugar 1L",
+  "inventory": [
+    {
+      "quantity": 6,
+      "expirydate": {
+        "$date": "2026-11-15T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e33db0f98ed2a80990"
+      },
+      "price": 90
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T10:49:36.187Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b04"
+  },
+  "name": "Almonds 250g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab5"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acc"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acd"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    }
+  ],
+  "description": "Premium raw California almonds 250g pack",
+  "inventory": [
+    {
+      "quantity": 220,
+      "expirydate": {
+        "$date": "2026-12-10T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e33db56a9bd4bfca89"
+      },
+      "price": 290
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b05"
+  },
+  "name": "Multigrain Crackers 300g",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab5"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acc"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acd"
+    }
+  ],
+  "description": "Baked multigrain crackers lightly salted 300g",
+  "inventory": [
+    {
+      "quantity": 400,
+      "expirydate": {
+        "$date": "2026-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3abd1c2162ec2a29b"
+      },
+      "price": 65
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b06"
+  },
+  "name": "Smartphone X12 Pro",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab6"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ace"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acf"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ac2"
+    }
+  ],
+  "description": "6.7-inch AMOLED 5G smartphone 256GB",
+  "inventory": [
+    {
+      "quantity": 49,
+      "expirydate": {
+        "$date": "2028-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e38d7f9763acb301c7"
+      },
+      "price": 42999
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:45:54.065Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b07"
+  },
+  "name": "Android Tablet T8",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab6"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ace"
+    },
+    {
+      "$oid": "69fb03f313707661c1408acf"
+    }
+  ],
+  "description": "10-inch Android tablet 128GB WiFi",
+  "inventory": [
+    {
+      "quantity": 40,
+      "expirydate": {
+        "$date": "2028-11-03T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e38d4571b619c4170b"
+      },
+      "price": 18999
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:44:58.595Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b08"
+  },
+  "name": "Bluetooth Earbuds Pro",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab6"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ace"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad0"
+    }
+  ],
+  "description": "True wireless earbuds with ANC 30hr battery",
+  "inventory": [
+    {
+      "quantity": 100,
+      "expirydate": {
+        "$date": "2029-11-05T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3cd27585b9d6df868"
+      },
+      "price": 3499
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b09"
+  },
+  "name": "Wireless Charging Pad 15W",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab6"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ace"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad0"
+    }
+  ],
+  "description": "Fast wireless charging pad Qi compatible",
+  "inventory": [
+    {
+      "quantity": 150,
+      "expirydate": {
+        "$date": "2030-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e37ee859f59fa23f67"
+      },
+      "price": 1299
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b0a"
+  },
+  "name": "Smartwatch Series 5",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab6"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acf"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad0"
+    }
+  ],
+  "description": "Health tracking smartwatch AMOLED display",
+  "inventory": [
+    {
+      "quantity": 55,
+      "expirydate": {
+        "$date": "2029-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3396c05a1b59d61a2"
+      },
+      "price": 8999
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b0b"
+  },
+  "name": "USB-C Fast Charger 65W",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab6"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408acf"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad0"
+    }
+  ],
+  "description": "65W GaN USB-C fast charger universal compatibility",
+  "inventory": [
+    {
+      "quantity": 200,
+      "expirydate": {
+        "$date": "2030-03-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e39c24b0e990730ae1"
+      },
+      "price": 999
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b0c"
+  },
+  "name": "Laptop ProBook 15",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad1"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad2"
+    }
+  ],
+  "description": "15.6-inch Intel i7 laptop 16GB RAM 512GB SSD",
+  "inventory": [
+    {
+      "quantity": 35,
+      "expirydate": {
+        "$date": "2029-11-07T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e327e394de4dca39b0"
+      },
+      "price": 67500
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:44:28.315Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b0d"
+  },
+  "name": "Wireless Keyboard & Mouse",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad1"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad2"
+    }
+  ],
+  "description": "2.4GHz wireless keyboard and mouse combo",
+  "inventory": [
+    {
+      "quantity": 78,
+      "expirydate": {
+        "$date": "2030-11-09T00:00:00.000Z"
+      },
+      "price": 1299,
+      "_id": {
+        "$oid": "6a02c3e346f7b0dfa8339c5d"
+      }
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-19T08:58:47.213Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b0e"
+  },
+  "name": "27-inch 4K Monitor",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad1"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad3"
+    }
+  ],
+  "description": "27-inch 4K IPS monitor with HDR support",
+  "inventory": [
+    {
+      "quantity": 5,
+      "expirydate": {
+        "$date": "2030-11-11T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e338819e1d3e2d3ff3"
+      },
+      "price": 28999
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-12T08:49:07.360Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b0f"
+  },
+  "name": "SanDisk 64GB USB 3.0 Pen Drive",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad1"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad3"
+    }
+  ],
+  "description": "High-speed USB 3.0 pen drive 64GB",
+  "inventory": [
+    {
+      "quantity": 300,
+      "expirydate": {
+        "$date": "2031-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e391740e17861b704a"
+      },
+      "price": 599
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b10"
+  },
+  "name": "Logitech Wireless Mouse M235",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad2"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad3"
+    }
+  ],
+  "description": "Compact 2.4GHz wireless mouse long battery life",
+  "inventory": [
+    {
+      "quantity": 120,
+      "expirydate": {
+        "$date": "2031-03-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e38b926eebfbaf36d2"
+      },
+      "price": 899
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b11"
+  },
+  "name": "Laptop Cooling Pad",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad2"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad3"
+    }
+  ],
+  "description": "USB-powered laptop cooling pad with dual fans",
+  "inventory": [
+    {
+      "quantity": 90,
+      "expirydate": {
+        "$date": "2031-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3517202fe655599a2"
+      },
+      "price": 799
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b12"
+  },
+  "name": "Paracetamol 500mg Strip",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab8"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad4"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad5"
+    }
+  ],
+  "description": "Paracetamol 500mg tablets strip of 10",
+  "inventory": [
+    {
+      "quantity": 500,
+      "expirydate": {
+        "$date": "2026-08-10T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3e1b870196d12a659"
+      },
+      "price": 22
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b13"
+  },
+  "name": "Vitamin C 1000mg 60 Tabs",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab8"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad4"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad5"
+    }
+  ],
+  "description": "Vitamin C effervescent tablets 60 count",
+  "inventory": [
+    {
+      "quantity": 280,
+      "expirydate": {
+        "$date": "2026-12-12T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e347835b377176171f"
+      },
+      "price": 349
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b14"
+  },
+  "name": "Cetirizine 10mg Strip",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab8"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad4"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad6"
+    }
+  ],
+  "description": "Antihistamine cetirizine 10mg strip of 10",
+  "inventory": [
+    {
+      "quantity": 360,
+      "expirydate": {
+        "$date": "2026-09-14T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e32ef718b8065b8081"
+      },
+      "price": 18
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b15"
+  },
+  "name": "Antacid Tablets 20s",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab8"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad4"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad6"
+    }
+  ],
+  "description": "Fast relief antacid chewable tablets pack of 20",
+  "inventory": [
+    {
+      "quantity": 400,
+      "expirydate": {
+        "$date": "2026-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e30a2e94690b5f6445"
+      },
+      "price": 45
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b16"
+  },
+  "name": "Multivitamin 30 Tabs",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab8"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad5"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad6"
+    }
+  ],
+  "description": "Daily multivitamin tablets for adults pack of 30",
+  "inventory": [
+    {
+      "quantity": 320,
+      "expirydate": {
+        "$date": "2027-03-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3fffb156b92491b4b"
+      },
+      "price": 199
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b17"
+  },
+  "name": "Ibuprofen 400mg Strip",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab8"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad5"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad6"
+    }
+  ],
+  "description": "Ibuprofen 400mg anti-inflammatory strip of 10",
+  "inventory": [
+    {
+      "quantity": 450,
+      "expirydate": {
+        "$date": "2026-10-20T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e38e799f31e4af03c0"
+      },
+      "price": 28
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b18"
+  },
+  "name": "Digital BP Monitor",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab9"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad7"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad8"
+    }
+  ],
+  "description": "Automatic upper arm blood pressure monitor",
+  "inventory": [
+    {
+      "quantity": 70,
+      "expirydate": {
+        "$date": "2030-08-16T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3a860274668286ee6"
+      },
+      "price": 1850
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b19"
+  },
+  "name": "Glucometer Kit",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab9"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad7"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad8"
+    }
+  ],
+  "description": "Blood glucose monitoring kit with 25 strips",
+  "inventory": [
+    {
+      "quantity": 45,
+      "expirydate": {
+        "$date": "2027-08-18T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3f824241adb94723a"
+      },
+      "price": 1299
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:41:37.655Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b1a"
+  },
+  "name": "Digital Thermometer",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab9"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad7"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad9"
+    }
+  ],
+  "description": "Fast read digital thermometer with fever alert",
+  "inventory": [
+    {
+      "quantity": 121,
+      "expirydate": {
+        "$date": "2030-08-20T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3df1076e081a90e42"
+      },
+      "price": 399
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b1b"
+  },
+  "name": "Pulse Oximeter",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab9"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad7"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad9"
+    }
+  ],
+  "description": "Fingertip pulse oximeter with OLED display",
+  "inventory": [
+    {
+      "quantity": 85,
+      "expirydate": {
+        "$date": "2030-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3901bdad9ac7aa805"
+      },
+      "price": 899
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b1c"
+  },
+  "name": "Nebulizer Machine",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab9"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad8"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad9"
+    }
+  ],
+  "description": "Compressor nebulizer for respiratory therapy",
+  "inventory": [
+    {
+      "quantity": 30,
+      "expirydate": {
+        "$date": "2031-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3e30fdecee3a1d0f3"
+      },
+      "price": 2499
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T11:36:15.927Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b1d"
+  },
+  "name": "Digital Weighing Scale",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab9"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad8"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ad9"
+    }
+  ],
+  "description": "Digital personal weighing scale with BMI calculator",
+  "inventory": [
+    {
+      "quantity": 60,
+      "expirydate": {
+        "$date": "2031-03-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e36312e2fd4fb0053a"
+      },
+      "price": 1199
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b1e"
+  },
+  "name": "Men's Slim Fit Chinos",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408aba"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ada"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adb"
+    }
+  ],
+  "description": "Slim fit stretch chinos available in 4 colours",
+  "inventory": [
+    {
+      "quantity": 130,
+      "expirydate": {
+        "$date": "2030-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e397f0235527ee2098"
+      },
+      "price": 899
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-13T05:47:29.509Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b1f"
+  },
+  "name": "Men's Polo T-Shirt",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408aba"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ada"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adb"
+    }
+  ],
+  "description": "100% cotton polo t-shirt pack of 2",
+  "inventory": [
+    {
+      "quantity": 200,
+      "expirydate": {
+        "$date": "2030-01-03T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3d8e632ccd1e606fd"
+      },
+      "price": 549
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b20"
+  },
+  "name": "Men's Formal Shirt",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408aba"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ada"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adc"
+    }
+  ],
+  "description": "Wrinkle-free formal shirt for men full sleeve",
+  "inventory": [
+    {
+      "quantity": 170,
+      "expirydate": {
+        "$date": "2030-01-05T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3d11009e45d206e72"
+      },
+      "price": 749
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b21"
+  },
+  "name": "Men's Track Pants",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408aba"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ada"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adc"
+    }
+  ],
+  "description": "Cotton blend track pants with zip pockets",
+  "inventory": [
+    {
+      "quantity": 180,
+      "expirydate": {
+        "$date": "2030-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e332117f95b0d78efc"
+      },
+      "price": 699
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b22"
+  },
+  "name": "Men's Casual Jacket",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408aba"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408adb"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adc"
+    }
+  ],
+  "description": "Lightweight hooded casual jacket for men",
+  "inventory": [
+    {
+      "quantity": 90,
+      "expirydate": {
+        "$date": "2030-09-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3b8eb0b3835f2a273"
+      },
+      "price": 1499
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b23"
+  },
+  "name": "Men's Boxer Shorts Pack of 3",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408aba"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408adb"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adc"
+    }
+  ],
+  "description": "100% cotton boxer shorts pack of 3",
+  "inventory": [
+    {
+      "quantity": 300,
+      "expirydate": {
+        "$date": "2031-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e369609758b8f5bd2c"
+      },
+      "price": 399
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b24"
+  },
+  "name": "Women's Kurti Set",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abb"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408add"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ade"
+    }
+  ],
+  "description": "Printed cotton kurti with palazzo set",
+  "inventory": [
+    {
+      "quantity": 180,
+      "expirydate": {
+        "$date": "2030-01-07T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3d0a0616c712ce72b"
+      },
+      "price": 1199
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b25"
+  },
+  "name": "Women's Denim Jacket",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abb"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408add"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ade"
+    }
+  ],
+  "description": "Classic blue denim jacket for women",
+  "inventory": [
+    {
+      "quantity": 95,
+      "expirydate": {
+        "$date": "2030-01-09T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3ce51df5b00d1073c"
+      },
+      "price": 1599
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b26"
+  },
+  "name": "Women's Floral Maxi Dress",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abb"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408add"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adf"
+    }
+  ],
+  "description": "Floral printed maxi dress lightweight fabric",
+  "inventory": [
+    {
+      "quantity": 110,
+      "expirydate": {
+        "$date": "2026-08-22T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3761af2b6189c597c"
+      },
+      "price": 1399
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b27"
+  },
+  "name": "Women's Leggings Pack of 2",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abb"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408add"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adf"
+    }
+  ],
+  "description": "Stretchable cotton leggings pack of 2",
+  "inventory": [
+    {
+      "quantity": 250,
+      "expirydate": {
+        "$date": "2031-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e30af2a06e84c3651e"
+      },
+      "price": 599
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b28"
+  },
+  "name": "Women's Cotton Saree",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abb"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ade"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adf"
+    }
+  ],
+  "description": "Pure cotton printed saree with blouse piece",
+  "inventory": [
+    {
+      "quantity": 130,
+      "expirydate": {
+        "$date": "2031-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3b755f072668b9d96"
+      },
+      "price": 999
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b29"
+  },
+  "name": "Women's Sports Bra Pack of 2",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aaf"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abb"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ade"
+    },
+    {
+      "$oid": "69fb03f313707661c1408adf"
+    }
+  ],
+  "description": "High-support sports bra pack of 2",
+  "inventory": [
+    {
+      "quantity": 200,
+      "expirydate": {
+        "$date": "2031-03-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e331bfa4caafb42829"
+      },
+      "price": 799
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b2a"
+  },
+  "name": "Dove Soap Bar Pack of 6",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abc"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae0"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae1"
+    }
+  ],
+  "description": "Moisturising Dove soap bar pack of 6 x 100g",
+  "inventory": [
+    {
+      "quantity": 400,
+      "expirydate": {
+        "$date": "2027-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e31c7044b849e193d5"
+      },
+      "price": 299
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b2b"
+  },
+  "name": "Head & Shoulders Shampoo 650ml",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abc"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae0"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae1"
+    }
+  ],
+  "description": "Anti-dandruff shampoo 650ml bottle",
+  "inventory": [
+    {
+      "quantity": 250,
+      "expirydate": {
+        "$date": "2027-09-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e36f44d6a1a213d290"
+      },
+      "price": 449
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b2c"
+  },
+  "name": "Nivea Body Lotion 400ml",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abc"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae0"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae2"
+    }
+  ],
+  "description": "Intensive moisture body lotion 400ml",
+  "inventory": [
+    {
+      "quantity": 300,
+      "expirydate": {
+        "$date": "2027-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3b3ac6ffdd15ad4d2"
+      },
+      "price": 299
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b2d"
+  },
+  "name": "Biotique Sunscreen SPF 50 120ml",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abc"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae0"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae2"
+    }
+  ],
+  "description": "Water-resistant sunscreen SPF 50 PA+++ 120ml",
+  "inventory": [
+    {
+      "quantity": 350,
+      "expirydate": {
+        "$date": "2027-03-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e399c696928e3755d7"
+      },
+      "price": 249
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b2e"
+  },
+  "name": "Colgate Toothpaste Pack of 3",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abc"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae1"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae2"
+    }
+  ],
+  "description": "Strong teeth toothpaste 200g pack of 3",
+  "inventory": [
+    {
+      "quantity": 500,
+      "expirydate": {
+        "$date": "2027-08-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3d7e5b603e1f27fb3"
+      },
+      "price": 199
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b2f"
+  },
+  "name": "Vaseline Petroleum Jelly 250ml",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aae"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abc"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae1"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae2"
+    }
+  ],
+  "description": "Pure petroleum jelly moisturiser 250ml",
+  "inventory": [
+    {
+      "quantity": 280,
+      "expirydate": {
+        "$date": "2028-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3750c55aa9e054eb1"
+      },
+      "price": 149
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b30"
+  },
+  "name": "A4 Copier Paper Box of 10 Reams",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abd"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae3"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae4"
+    }
+  ],
+  "description": "80gsm A4 copier paper 500 sheets per ream box of 10",
+  "inventory": [
+    {
+      "quantity": 40,
+      "expirydate": {
+        "$date": "2030-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3554f9d79a31e3ec6"
+      },
+      "price": 2499
+    },
+    {
+      "quantity": 50,
+      "expirydate": {
+        "$date": "2026-11-27T00:00:00.000Z"
+      },
+      "price": 100,
+      "_id": {
+        "$oid": "6a0eb6dfb8a535d3356fb649"
+      }
+    },
+    {
+      "quantity": 100,
+      "expirydate": {
+        "$date": "2026-11-25T00:00:00.000Z"
+      },
+      "price": 35,
+      "_id": {
+        "$oid": "6a0eb728b8a535d3356fb800"
+      }
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-21T07:41:28.153Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b31"
+  },
+  "name": "Classmate Notebook Pack of 12",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abd"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae3"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae4"
+    }
+  ],
+  "description": "200-page ruled notebooks pack of 12",
+  "inventory": [
+    {
+      "quantity": 350,
+      "expirydate": {
+        "$date": "2030-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e39423de5c455c8bfc"
+      },
+      "price": 599
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b32"
+  },
+  "name": "Scotch Tape Pack of 12",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abd"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae3"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae5"
+    }
+  ],
+  "description": "Clear adhesive tape 25m roll pack of 12",
+  "inventory": [
+    {
+      "quantity": 490,
+      "expirydate": {
+        "$date": "2030-09-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e31a8521f9a77b7740"
+      },
+      "price": 349
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-12T08:36:37.195Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b33"
+  },
+  "name": "Sticky Notes Pack of 12",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abd"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae3"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae5"
+    }
+  ],
+  "description": "Self-adhesive sticky notes 100 sheets pack of 12",
+  "inventory": [
+    {
+      "quantity": 600,
+      "expirydate": {
+        "$date": "2031-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e387beda12ba894111"
+      },
+      "price": 249
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b34"
+  },
+  "name": "Whiteboard Marker Pack of 24",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abd"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae4"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae5"
+    }
+  ],
+  "description": "Dry-erase whiteboard markers assorted colours pack of 24",
+  "inventory": [
+    {
+      "quantity": 400,
+      "expirydate": {
+        "$date": "2028-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e389b930d0f27b1039"
+      },
+      "price": 499
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b35"
+  },
+  "name": "Scissors Pack of 10",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abd"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae4"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae5"
+    }
+  ],
+  "description": "Stainless steel multi-purpose scissors pack of 10",
+  "inventory": [
+    {
+      "quantity": 250,
+      "expirydate": {
+        "$date": "2031-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e365d7cfa6ffa4082a"
+      },
+      "price": 399
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b36"
+  },
+  "name": "Cotton Bedsheet King Size Pack of 2",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae6"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae7"
+    }
+  ],
+  "description": "220TC cotton bedsheet with pillow covers king size pack of 2",
+  "inventory": [
+    {
+      "quantity": 120,
+      "expirydate": {
+        "$date": "2031-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e311dfcbc2ed3a3260"
+      },
+      "price": 1299
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b37"
+  },
+  "name": "Door Mat Pack of 3",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae6"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae7"
+    }
+  ],
+  "description": "Coir anti-slip door mat pack of 3 assorted sizes",
+  "inventory": [
+    {
+      "quantity": 130,
+      "expirydate": {
+        "$date": "2031-06-01T00:00:00.000Z"
+      },
+      "price": 599,
+      "_id": {
+        "$oid": "6a02c3e37d9196cfe1b2eed0"
+      }
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-05-22T03:54:47.458Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b38"
+  },
+  "name": "Steel Kitchen Rack 4-Tier",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae6"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae8"
+    }
+  ],
+  "description": "Heavy duty 4-tier steel kitchen storage rack",
+  "inventory": [
+    {
+      "quantity": 80,
+      "expirydate": {
+        "$date": "2035-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3c13b31143c83a88c"
+      },
+      "price": 1899
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b39"
+  },
+  "name": "Wall Mirror 24x36 inch",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae6"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae8"
+    }
+  ],
+  "description": "Frameless rectangular wall mirror 24x36 inch",
+  "inventory": [
+    {
+      "quantity": 60,
+      "expirydate": {
+        "$date": "2035-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e306e3046d16b9a5a5"
+      },
+      "price": 1499
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b3a"
+  },
+  "name": "Sofa Cover 3-Seater Pack of 2",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae7"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae8"
+    }
+  ],
+  "description": "Stretchable sofa cover 3-seater pack of 2",
+  "inventory": [
+    {
+      "quantity": 100,
+      "expirydate": {
+        "$date": "2031-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e31a0dec4ceabfa02e"
+      },
+      "price": 799
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b3b"
+  },
+  "name": "Memory Foam Pillow Pack of 2",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae7"
+    },
+    {
+      "$oid": "69fb03f313707661c1408ae8"
+    }
+  ],
+  "description": "Contour memory foam pillow pack of 2",
+  "inventory": [
+    {
+      "quantity": 90,
+      "expirydate": {
+        "$date": "2031-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3a797235a085ed237"
+      },
+      "price": 1599
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b3c"
+  },
+  "name": "Scotch-Brite Scrub Pad Pack of 12",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abf"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae9"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aea"
+    }
+  ],
+  "description": "Heavy-duty scrub pads pack of 12",
+  "inventory": [
+    {
+      "quantity": 600,
+      "expirydate": {
+        "$date": "2028-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e35268fc0c0ab8d5f7"
+      },
+      "price": 299
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b3d"
+  },
+  "name": "Ariel Washing Powder 4kg",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abf"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae9"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aea"
+    }
+  ],
+  "description": "Concentrated washing powder 4kg pack",
+  "inventory": [
+    {
+      "quantity": 350,
+      "expirydate": {
+        "$date": "2027-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3d6c3e531ec367d18"
+      },
+      "price": 499
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b3e"
+  },
+  "name": "Tissue Paper Roll Pack of 24",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abf"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae9"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aeb"
+    }
+  ],
+  "description": "Soft 2-ply tissue paper rolls pack of 24",
+  "inventory": [
+    {
+      "quantity": 500,
+      "expirydate": {
+        "$date": "2028-06-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3dc3c1a86b9bb2918"
+      },
+      "price": 449
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b3f"
+  },
+  "name": "Harpic Toilet Cleaner 1L Pack of 6",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abf"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae9"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aeb"
+    }
+  ],
+  "description": "Powerful toilet cleaner 1L pack of 6",
+  "inventory": [
+    {
+      "quantity": 280,
+      "expirydate": {
+        "$date": "2027-09-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3e98c8cb346e8b7b5"
+      },
+      "price": 599
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b40"
+  },
+  "name": "Vim Dishwash Liquid 2L Pack of 4",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abf"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408aea"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aeb"
+    }
+  ],
+  "description": "Concentrated dishwash liquid 2L pack of 4",
+  "inventory": [
+    {
+      "quantity": 320,
+      "expirydate": {
+        "$date": "2027-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3b7bf9132338d0dc4"
+      },
+      "price": 549
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69fb052f13707661c1408b41"
+  },
+  "name": "Garbage Bags Pack of 120",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abf"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408aea"
+    },
+    {
+      "$oid": "69fb03f313707661c1408aeb"
+    }
+  ],
+  "description": "Heavy-duty garbage bags 3 sizes pack of 120",
+  "inventory": [
+    {
+      "quantity": 700,
+      "expirydate": {
+        "$date": "2029-01-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "6a02c3e3af203af281512682"
+      },
+      "price": 349
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a0e82e30ac85b97226a020b"
+  },
+  "name": "abc",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab4"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ac8"
+    }
+  ],
+  "description": "",
+  "inventory": [
+    {
+      "quantity": 25,
+      "expirydate": {
+        "$date": "2026-05-30T00:00:00.000Z"
+      },
+      "price": 35,
+      "_id": {
+        "$oid": "6a0e82e30ac85b97226a020c"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-05-21T03:58:27.104Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-21T04:00:04.667Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0e83030ac85b97226a023a"
+  },
+  "name": "abc",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aac"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408abe"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ae6"
+    }
+  ],
+  "description": "",
+  "inventory": [
+    {
+      "quantity": 49,
+      "expirydate": {
+        "$date": "2026-05-30T00:00:00.000Z"
+      },
+      "price": 65,
+      "_id": {
+        "$oid": "6a0e83030ac85b97226a023b"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-05-21T03:58:59.172Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-21T03:58:59.172Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0eb5c6b8a535d3356fb3d7"
+  },
+  "name": "Ipad",
+  "zoneid": {
+    "$oid": "69fb02d713707661c1408aad"
+  },
+  "categoryid": {
+    "$oid": "69fb032d13707661c1408ab7"
+  },
+  "supplierids": [
+    {
+      "$oid": "69fb03f313707661c1408ad1"
+    }
+  ],
+  "description": "",
+  "inventory": [
+    {
+      "quantity": 1,
+      "expirydate": {
+        "$date": "2029-08-24T00:00:00.000Z"
+      },
+      "price": 30000,
+      "_id": {
+        "$oid": "6a0eb5c6b8a535d3356fb3d8"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-05-21T07:35:34.590Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-21T07:35:34.590Z"
+  },
+  "__v": 0
+}]
